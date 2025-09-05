@@ -1,0 +1,28 @@
+.draftEmail {
+    margin: 1rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    height: 80vh;
+}
+
+.prompt {
+    margin: 1rem;
+    width: 40vw;
+}
+
+.generatedEmail {
+    margin: 1rem;
+    width: 40vw;
+    height: 75vh;
+    overflow-y: scroll;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.highlight {
+    background-color: yellow;
+    color: inherit;
+}

@@ -1,0 +1,13 @@
+Form {
+    margin-top: 2rem;
+}
+
+.form-container {
+    display: grid;
+    grid-template-columns: 20% 25%;
+    margin: 0.5rem;
+}
+
+Button {
+    margin: 0.5rem;
+}

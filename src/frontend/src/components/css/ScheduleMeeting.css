@@ -1,0 +1,42 @@
+.slot {
+    padding: "10px";
+    margin: "10px";
+    border-radius: "10px";
+    background-color: white;
+    border: 1px solid black;
+}
+
+.slot:hover {
+    cursor: pointer;
+    background-color: #282c34;
+    color: white;
+}
+
+.selectedSlot {
+    background-color: #282c34;
+    color: white;
+}
+
+.slots {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    overflow-y: scroll;
+}
+
+.time {
+    display: flex;
+}
+
+.dates {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    height: 65vh;
+}
+
+.date {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}

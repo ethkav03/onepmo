@@ -1,0 +1,59 @@
+Timestamp: 2025-04-19
+
+Transcript: Transcript 1.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.565255290460992
+- Decisions Made: 0.516113497733447
+- Action Items: 0.7757767474396735
+- Average: 0.6190485118780374
+
+Jaccard Similarities:
+- Topics Discussed: 0.375
+- Decisions Made: 0.18604651162790697
+- Action Items: 0.5581395348837209
+- Average: 0.37306201550387597
+********************************************************
+Kickoff meeting for designing a new remote control Product goals: original, trendy, user-friendly Design steps: functional, conceptual, desired design Financial objectives: production cost < €12.5, selling price €25, profit target €50 million Remote control features: multiple devices, few buttons, lit for dark use, shock-resistant, waterproof, whistle tracking Remote control should control multiple devices Remote control should have whistle tracking feature Find out more about industrial design for whistle tracking feature Industrial Designer Next meeting Think about number of buttons, lighting, and user convenience User Interface Designer Next meeting Find out absolute requirements for a remote control Market Expert Next meeting
+********************************************************
+Designing a new remote control Functional, conceptual, and desired design steps Financial objectives and pricing strategy Features: multiple device control, few buttons, lighted for dark use, shock and water resistance Innovative features: whistle tracking for remote control location Market research and user needs Remote control should control multiple devices Design should include few buttons and be user-friendly Consider lighted feature for use in the dark Explore shock and water resistance, including waterproof for bath use Investigate whistle tracking feature for locating the remote Production cost should be under €12.50, selling price at €25, targeting €50M profit Research industrial design for whistle tracking and other discussed features Industrial Designer Next meeting Think about user interface design (number of buttons, lighted feature, etc.) User Interface Designer Next meeting Identify absolute requirements for a remote control from a user perspective Market Expert Next meeting------------------------------------------------------
+Transcript: Transcript 10.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.6885967304484716
+- Decisions Made: 0.7904088374608373
+- Action Items: 0.4804974645666155
+- Average: 0.6531676774919748
+
+Jaccard Similarities:
+- Topics Discussed: 0.5087719298245614
+- Decisions Made: 0.54
+- Action Items: 0.3564356435643564
+- Average: 0.46840252446297265
+********************************************************
+Cannabis delivery and dispensary feasibility analysis Cannabis social equity program Challenges faced by equity applicants Community outreach and feedback Proposed ordinance to allow cannabis delivery and equity dispensary facilities Licensing caps and equity priorities Zoning and buffer requirements Enforcement of illicit delivery businesses Equity dispensary feasibility study Green Zone expansion Application process for equity dispensaries Predatory practices and protections for equity applicants Resource requirements and funding Public comments and council discussions Direct city attorney to prepare an ordinance to allow cannabis delivery and equity dispensary facilities No licensing cap on delivery businesses Delivery licenses to be made available exclusively to equity applicants Expand the Green Zone for dispensaries Allocate eight new adult-use dispensary licenses to verified equity applicants Use a hybrid application process, including a merit-based review and lottery Strengthen the Long Beach Municipal Code and provide additional education, training, and direct technical assistance to equity applicants Add two full-time employees to support the administration and expansion of the program Increase the cannabis business license tax by 0.25% for all cannabis businesses Report back on the status of these new equity license types in 24 months Eliminate the proposed tax increase and look for alternative funding Focus on a more merit-based process than the one presented by staff Prepare an ordinance to allow cannabis delivery and equity dispensary facilities City Attorney N/A Conduct a feasibility study on increasing the buffer between dispensaries to 1500 feet Staff N/A Provide an analysis of the pros and cons of increasing the buffer between dispensaries Staff N/A Allocate $50,000 for a consultant to conduct a co-designing process with the community Staff N/A Develop a software program to streamline the review of applications, administer grant funding, and provide reports on equity program statistics Staff N/A Hire two full-time employees to support the administration and expansion of the program Staff N/A Explore alternative funding options to avoid increasing the cannabis business license tax Staff N/A Develop a more merit-based application process Staff N/A
+********************************************************
+Cannabis delivery and dispensary feasibility analysis Expansion of the Green Zone for dispensaries Social equity program for cannabis business ownership Licensing caps and predatory practices Zoning and buffer requirements for cannabis businesses Merit-based vs. lottery application processes Tax increases for cannabis businesses Community outreach and feedback Enforcement of illicit cannabis delivery businesses No licensing cap on delivery businesses Delivery licenses to be made available exclusively to equity applicants Expand the Green Zone for dispensaries by removing certain buffers Allocate eight new adult-use dispensary licenses exclusively to equity applicants Use a hybrid application process combining merit-based review and lottery Strengthen municipal code protections for equity applicants Provide additional education, training, and technical assistance to equity applicants Add two full-time employees to support the equity program Explore alternative funding options before implementing a tax increase Prepare an ordinance to allow cannabis delivery and equity dispensary facilities City Attorney February 2022 Hire a consultant for community engagement and co-designing process Office of Cannabis Oversight April 2022 Develop and implement the application process for equity dispensaries Office of Cannabis Oversight May 2022 Conduct spatial analysis and review community feedback on buffer amendments Development Services December 2021 Report back on the status of new equity license types Office of Cannabis Oversight 24 months from implementation Explore alternative funding options for the equity program Financial Management Department Before ordinance drafting------------------------------------------------------
+Transcript: Transcript 2.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.7400057673342862
+- Decisions Made: 0.2507751956589088
+- Action Items: 0.816118835554315
+- Average: 0.6022999328491699
+
+Jaccard Similarities:
+- Topics Discussed: 0.5087719298245614
+- Decisions Made: 0.1320754716981132
+- Action Items: 0.4065934065934066
+- Average: 0.3491469360386937
+********************************************************
+Proposed motion 2018-0266 Allocation of lodging tax revenues Affordable workforce housing Arts, culture, and heritage funding Tourism promotion fund Maintenance and upgrades for Safeco Field Mariners lease agreement Economic impact of the Mariners Public facilities district funding Approved previous motions related to lodging tax revenues No decisions made during this meeting Develop a countywide strategic arts, heritage, historic preservation and culture plan Executive December 31, 2019 Set up a tourism promotion fund Council, executive, and county visitor and tourism organizations Not specified Develop and transmit legislation to support identified plan allocation Executive Not specified Review and potentially adopt an interlocal agreement between the city and the county Council Not specified Take legislative action to approve funds for the Kent Special Events Center Council Not specified Transmit two reports (strategic reports regarding arts and heritage funding and tourism promotion) to the Council Executive Not specified
+********************************************************
+Allocation of lodging tax revenues for arts, culture, heritage museums, and affordable workforce housing Use of lodging tax revenues for tourism promotion and capital projects Financing and maintenance of Safeco Field (now T-Mobile Park) Mariners' lease agreement and proposed upgrades to the stadium Economic impact of the Mariners on King County Public facility district (PFD) and its role in managing the stadium Comparison of state law and proposed motion regarding lodging tax allocations Approval of previous motions related to transit-oriented development and Building for Culture Program Proposed motion to allocate lodging tax revenues starting January 1, 2020, with specific percentages for arts, housing, and tourism Requirement for the executive to develop a strategic arts and culture plan by December 31, 2019 Requirement for collaboration on setting up a tourism promotion fund Develop a countywide strategic arts, heritage, historic preservation, and Culture Plan Executive December 31, 2019 Develop and transmit legislation to support identified plan allocations Executive Not specified Set up a tourism promotion fund in collaboration with the Council, executive, and county visitor and tourism organizations Council, Executive, and Tourism Organizations Not specified Review and potentially approve the proposed agreement between the county and the public facility district Council August 29, 2018 Provide additional information on economic impact and revenue generated by the Mariners Mariners Organization and Staff Not specified------------------------------------------------------

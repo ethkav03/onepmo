@@ -1,0 +1,36 @@
+.columns {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: .5rem;
+}
+
+.modal-button {
+    width: 20%;
+    margin-left: 5%;
+}
+
+.task-form {
+    margin: 10%;
+}
+
+.form-container {
+    display: grid;
+    grid-template-columns: 30% 45%;
+}
+
+.create-task-modal {
+    display: 'flex';
+    justify-content: 'center';
+    align-items: 'center';
+    margin-top: 5rem;
+    padding: 3rem;
+}
+
+.task-modal {
+    display: 'flex';
+    justify-content: 'center';
+    align-items: 'center';
+    margin-top: 5rem;
+    padding: 3rem;
+}

@@ -1,0 +1,16 @@
+Timestamp: 2025-03-24
+
+Transcript: Transcript 1.txt
+Model 1 Output: mistralai/mistral-small-3.1-24b-instruct:free
+Kickoff meeting for designing a new remote control Product goals: original, trendy, user-friendly Design steps: functional, conceptual, desired design Financial objectives: production cost < €12.5, selling price €25, profit €50 million Remote control features: multiple devices, few buttons, lit for dark use, shock-resistant, waterproof, whistle tracking Remote control should be for multiple devices Explore whistle tracking feature for originality Find out more about industrial design for discussed features Industrial Designer Next meeting Think about user interface points (number of buttons, lighting, convenience) User Interface Designer Next meeting Identify absolute requirements for a remote control Market Expert Next meeting
+Model 2 Output: google/gemma-3-4b-it:free
+New remote control design Product goals (original, trendy, user-friendly) Functional design (user needs, technical functions) Conceptual design (components, user interface trends) Desired design (implementation and detailing) Financial objectives (production cost, selling price, profit) Features and functionality (multiple devices, lighting, whistle tracking, waterproofing) Industrial design consultation The remote control should be designed for multiple devices. Consider incorporating lighting for use in the dark. Explore the possibility of a whistle-tracking remote control. Investigate waterproofing the remote control (potentially with a separate protective case). The Industrial Designer will be consulted for the overall design. Consult with Industrial Designer regarding overall design Speaker B Next meeting (30 minutes) User Interface Designer to consider button number, lighting, and user convenience Speaker B To be determined Market Expert to identify absolute requirements for a remote control Speaker B To be determined Team to review emails for advice All Speakers Soon
+Cosine Similarity: 0.5013201343108342
+------------------------------------------------------
+Transcript: Transcript 2.txt
+Model 1 Output: mistralai/mistral-small-3.1-24b-instruct:free
+Commercial development project details Revenue generation from restaurant and hotel Community benefits and obligations Speed limit and traffic concerns Hotel building specifications Public comments and support for the project Decision to proceed with the project based on public support Proceed with the commercial development project All N/A
+Model 2 Output: google/gemma-3-4b-it:free
+Proposed development (likely a hotel and restaurant) Development timeline (five months of work) Self-sufficiency of the development Hotel height (four floors, 177% occupancy) Traffic concerns (speed limit on a nearby road) Public comment regarding the project No decisions were formally made during this excerpt. Determine the number of people who oppose the project. Chairman (implied) Unknown Investigate traffic concerns on nearby roads. Unknown Unknown
+Cosine Similarity: 0.36589953354727117
+------------------------------------------------------

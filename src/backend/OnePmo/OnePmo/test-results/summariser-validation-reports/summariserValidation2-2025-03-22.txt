@@ -1,0 +1,44 @@
+Timestamp: 2025-03-22
+
+Transcript: Transcript 1.txt
+Model 1 Output: mistralai/mistral-small-3.1-24b-instruct:free
+```json
+{
+  "date": "Not specified",
+  "attendees": ["Speaker A", "Speaker B", "Speaker C"],
+  "agenda_items": [
+    "Welcome and introduction",
+    "Product goal and design steps",
+    "Brainstorming ideas for the remote control",
+    "Financial objectives",
+    "Action items and next steps"
+  ],
+  "key_decisions": [
+    "The remote control should be original, trendy, and user-friendly.",
+    "The design process will include functional, conceptual, and desired design steps.",
+    "The remote control should be able to control multiple devices.",
+    "Considerations for lighting, durability, and waterproofing.",
+    "Explore the idea of a whistle-tracking remote control."
+  ],
+  "action_items": [
+    "Industrial Designer to find out more about industrial design and working functions.",
+    "User Interface Designer to think about the number of buttons, lighting,
+------------------------------------------------------
+Transcript: Transcript 2.txt
+Model 1 Output: mistralai/mistral-small-3.1-24b-instruct:free
+Based on the provided text, here's the summary in the requested JSON format:
+
+```json
+{
+  "date": "Not specified",
+  "attendees": ["Chairman", "Speaker 1", "Speaker 2", "Lorice (negative)", "Other community members"],
+  "agenda_items": ["Discussion on a commercial development project", "Public comments on the project"],
+  "key_decisions": ["No formal decisions were made in the provided text."],
+  "action_items": [
+    "Consider the revenue benefits from the restaurant and hotel for the community",
+    "Address speeding concerns on the mentioned road",
+    "No formal action items were assigned in the provided text."
+  ]
+}
+```
+------------------------------------------------------

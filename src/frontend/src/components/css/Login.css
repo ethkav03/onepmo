@@ -1,0 +1,45 @@
+.Login {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8rem;
+}
+
+.Login > img {
+    width: 25rem;
+}
+
+.Login > button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: white;
+    color: black;
+    height: 4rem;
+    width: 20rem;
+    border: 2px solid grey;
+    border-radius: 2.5rem;
+    font-size: 1.5rem;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.Login > button > img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.Login > button > p {
+    font-size: 1.5rem;
+    text-align: center;
+    margin: 0;
+}
+
+.Login > button:hover {
+    cursor: pointer;
+    background-color: #282c34;
+    color: white;
+}

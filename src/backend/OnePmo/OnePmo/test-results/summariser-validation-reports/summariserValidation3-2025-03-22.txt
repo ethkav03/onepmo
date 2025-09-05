@@ -1,0 +1,51 @@
+Timestamp: 2025-03-22
+
+Transcript: Transcript 1.txt
+Model 1 Output: mistralai/mistral-small-3.1-24b-instruct:free
+Here is the structured summary in JSON format:
+
+```json
+{
+  "topics_discussed": [
+    "Kickoff meeting for designing a new remote control",
+    "Product goals: original, trendy, user-friendly",
+    "Design steps: functional, conceptual, desired design",
+    "Financial objectives: production cost < €12.5, selling price = €25, target profit = €50 million",
+    "Remote control features: multiple devices, few buttons, lit for dark use, shock-resistant, waterproof, whistle tracking"
+  ],
+  "decisions_made": [
+    "Remote control should be for multiple devices",
+    "Consider whistle tracking feature for originality"
+  ],
+  "action_items": [
+    {
+      "task": "Find out more about industrial design and working functions discussed",
+      "owner": "Industrial Designer",
+      "due_date": "Next meeting"
+    },
+    {
+      "task": "Think
+------------------------------------------------------
+Transcript: Transcript 2.txt
+Model 1 Output: mistralai/mistral-small-3.1-24b-instruct:free
+```json
+{
+  "topics_discussed": [
+    "Commercial development project",
+    "Revenue from restaurant and hotel",
+    "Speed limit and traffic concerns",
+    "Public comments on the development project"
+  ],
+  "decisions_made": [
+    "Approval of the development project based on the show of hands"
+  ],
+  "action_items": [
+    {
+      "task": "Proceed with the development project",
+      "owner": "Developers",
+      "due_date": "N/A"
+    }
+  ]
+}
+```
+------------------------------------------------------

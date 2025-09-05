@@ -1,0 +1,18 @@
+.task {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: .5rem;
+    width: 12rem;
+}
+
+.task:hover {
+    cursor: pointer;
+    background-color: #282c34;
+    color: white;
+}
+
+.taskBody {
+    text-align: left;
+}

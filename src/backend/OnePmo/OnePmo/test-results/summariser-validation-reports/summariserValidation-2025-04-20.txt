@@ -1,0 +1,202 @@
+Timestamp: 2025-04-20
+
+Transcript: Transcript 1.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.600099198148979
+- Decisions Made: 0.3893957789726338
+- Action Items: 0.8923014143544528
+- Average: 0.6272654638253552
+
+Jaccard Similarities:
+- Topics Discussed: 0.8571428571428571
+- Decisions Made: 0.7857142857142857
+- Action Items: 0.9142857142857143
+- Average: 0.8523809523809524
+********************************************************
+Kickoff meeting for designing a new remote control Product goals: original, trendy, user-friendly Design steps: functional, conceptual, desired design Financial objectives: production cost < €12.5, selling price €25, profit target €50 million Remote control features: multiple devices, few buttons, lit for dark use, shock-resistant, waterproof, whistle tracking Remote control should control multiple devices Consider whistle tracking feature for originality Find out more about industrial design for discussed features Industrial Designer Next meeting Think about number of buttons, lighting, and user convenience User Interface Designer Next meeting Identify absolute requirements for a remote control Market Expert Next meeting
+********************************************************
+Designing a new remote control Functional, conceptual, and desired design steps Financial objectives and pricing strategy Features like few buttons, lighted for dark use, water-proof, shock-resistant Innovative features like whistle tracking for remote control location Market research and user needs Remote control should control multiple devices Design should be original, trendy, and user-friendly Production cost should be lower than 12.5 Euros with a selling price of twice that Target profit is 50 million Euros Consider optional accessories like plastic protection and waterproof box Research industrial design for whistle tracking remote control Industrial Designer Next meeting Think about number of buttons, lighting, and user convenience User Interface Designer Next meeting Find out absolute requirements for a remote control from user perspective Market Expert Next meeting
+------------------------------------------------------
+Transcript: Transcript 10.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.8096568446607514
+- Decisions Made: 0.6726457799287404
+- Action Items: 0.47458814342445094
+- Average: 0.6522969226713143
+
+Jaccard Similarities:
+- Topics Discussed: 0.9230769230769231
+- Decisions Made: 0.8333333333333334
+- Action Items: 0.74
+- Average: 0.8321367521367522
+********************************************************
+Cannabis delivery and dispensary feasibility analysis Cannabis social equity program Expanding the Green Zone for dispensaries Application process for equity dispensary licenses Protecting equity applicants from predatory practices Tax increase on cannabis businesses Staffing and resource requirements for the cannabis program Community feedback and outreach Enforcement of illicit cannabis delivery businesses Direct the city attorney to prepare an ordinance to allow cannabis delivery and equity dispensary facilities in Long Beach. Expand the Green Zone in Long Beach to allow more opportunities for equity applicants. Allocate eight new adult-use dispensary licenses exclusively to verified equity applicants. Use a hybrid application process, including a merit-based review and lottery, to select equity applicants for dispensary licenses. Strengthen the Long Beach Municipal Code and provide additional education, training, and direct technical assistance to equity applicants. Add two full-time employees to support the administration and expansion of the cannabis program. Increase the cannabis business license tax by 0.25% for all cannabis businesses. Report back on the status of these new equity license types in 24 months. Prepare an ordinance to allow cannabis delivery and equity dispensary facilities City Attorney N/A Expand the Green Zone in Long Beach City Staff N/A Allocate eight new adult-use dispensary licenses exclusively to verified equity applicants City Staff N/A Develop a hybrid application process, including a merit-based review and lottery City Staff N/A Strengthen the Long Beach Municipal Code and provide additional education, training, and direct technical assistance to equity applicants City Staff N/A Hire two full-time employees to support the administration and expansion of the cannabis program City Manager N/A Increase the cannabis business license tax by 0.25% City Council N/A Report back on the status of these new equity license types in 24 months City Staff 24 months from now
+********************************************************
+Cannabis delivery and dispensary feasibility analysis Social equity program for cannabis business ownership Expansion of the Green Zone for dispensaries Licensing caps and predatory practices Zoning and buffer requirements for cannabis businesses Enforcement against illicit delivery businesses Merit-based vs. lottery application processes Taxation and funding for the equity program No licensing cap on delivery businesses Delivery licenses to be made available exclusively to equity applicants Expand the Green Zone for dispensaries by removing certain buffers Allocate eight new adult-use dispensary licenses exclusively to equity applicants Use a hybrid application process (merit-based review and lottery) for dispensary licenses Strengthen municipal code protections against predatory practices Provide additional education, training, and technical assistance to equity applicants Explore alternative funding options before implementing a tax increase Prepare an ordinance to allow cannabis delivery and equity dispensary facilities City Attorney Not specified Hire a consultant for community co-designing process to develop evaluation criteria Office of Cannabis Oversight Not specified Conduct spatial analysis and review community feedback on buffer amendments City Staff Not specified Explore grant funding and state resources for program funding City Staff Not specified Report back on the status of new equity license types in 24 months Office of Cannabis Oversight 24 months from implementation Develop a software program for equity program administration Office of Cannabis Oversight Not specified
+------------------------------------------------------
+Transcript: Transcript 2.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.6840427168698412
+- Decisions Made: 0.3358825530637211
+- Action Items: 0.853416860807828
+- Average: 0.6244473769137967
+
+Jaccard Similarities:
+- Topics Discussed: 0.7666666666666667
+- Decisions Made: 0.6129032258064516
+- Action Items: 0.8043478260869565
+- Average: 0.7279725728533583
+********************************************************
+Proposed motion 2018 0266 Allocation of lodging tax revenues Affordable workforce housing Arts, culture, and heritage funding Tourism promotion Maintenance and upgrades for Safeco Field Economic impact of the Mariners Public facilities district funding Hotel motel tax revenue Future lease terms with the Mariners Approved previous motions related to lodging tax revenues No decisions made during this meeting Develop a countywide strategic arts, heritage, historic preservation and culture plan Executive December 31st, 2019 Set up a tourism promotion fund Council, executive, and county visitor and tourism organizations Not specified Develop and transmit legislation to support identified plan allocation Executive Not specified Review and potentially adopt an interlocal agreement between the city and the county Council Not specified Take legislative action to approve funds for the Kent Special Events Center Council Not specified Transmit two reports (strategic reports regarding arts and heritage funding and tourism promotion) to the Council Executive Not specified
+********************************************************
+Allocation of lodging tax revenues for arts, culture, heritage museums, and affordable workforce housing Use of lodging tax revenues for tourism promotion and capital projects Financing and bond issuance for affordable workforce housing Maintenance and upgrades for Safeco Field Economic impact of the Seattle Mariners on the region Public facility district (PFD) and its role in managing Safeco Field Lease negotiations and terms between the Mariners and the PFD Attendance trends in Major League Baseball and their financial implications Approval of previous motions related to the allocation of lodging tax revenues Intent to allocate lodging tax revenues starting January 1, 2020, as specified in the proposed motion Requirement for the executive to develop a countywide strategic arts, heritage, and culture plan by December 31, 2019 Requirement for collaboration between the Council, executive, and tourism organizations to set up a tourism promotion fund Develop a countywide strategic arts, heritage, and culture plan Executive 2019-12-31 Set up a tourism promotion fund Council, executive, and county visitor and tourism organizations Not specified Transmit legislation to support identified plan allocations Executive Not specified Review and potentially approve the Interlocal agreement between the county and the PFD Council Not specified Provide additional information on economic impact and revenue generation from the Mariners Mariners organization and staff Not specified
+------------------------------------------------------
+Transcript: Transcript 3.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.8067106449345253
+- Decisions Made: 0.11952286093343936
+- Action Items: 0.6180955179244259
+- Average: 0.5147763412641302
+
+Jaccard Similarities:
+- Topics Discussed: 0.9583333333333334
+- Decisions Made: 0.75
+- Action Items: 0.7755102040816326
+- Average: 0.8279478458049887
+********************************************************
+Funding for Parks, Recreation, Marine, and Animal Care Department Increased police presence Cleaner streets and street sweeping Funding for libraries People's Budget Defunding the police Investing in community resources Language access Housing and rental assistance Mental health services Youth programs Ethics Commission funding Climate Action and Adaptation Plan No decisions were made during this meeting. Consider Parks, Recreation, Marine, and Animal Care Department as part of health, safety, and quality of life City Council Ongoing Increase police presence in District 5 City Council Ongoing Hire additional street sweeping employees Public Works Department Ongoing Provide additional funds for libraries City Council Ongoing Adopt the People's Budget City Council Ongoing Defund the police and reinvest in community resources City Council Ongoing Implement language access policy City Council Ongoing Fund additional housing navigator position City Council Ongoing Increase Measure US fund to $1 million City Council Ongoing Fund Ethics Commission for an ethics officer City Council Ongoing Fund Climate Action and Adaptation Plan City Council Ongoing
+********************************************************
+Funding for Parks, Recreation, Marine, and Animal Care Department Increased police presence and safety concerns Cleaner streets and public works Library funding and programs People's Budget Coalition demands Language access and equity Housing and rental assistance Defunding the police and reallocating funds to community services Climate action and adaptation Ethics Commission funding Youth development and participatory budgeting Receive and file the mayor's message with no additional recommendations Continue funding for Parks, Recreation, Marine, and Animal Care Department City Council 2023 Increase police presence in District five City Council Not specified Hire additional street sweeping employees Public Works Department Not specified Fund library STEM programs and mental health services for teens City Council Not specified Adopt the People's Budget City Council Not specified Implement language access policy City Council Not specified Fund additional housing navigator position City Council Not specified Defund the police and reallocate funds to community services City Council Not specified Fund Climate Action and Adaptation Plan City Council Not specified Provide additional funding for Ethics Commission City Council Not specified Invest in youth development and participatory budgeting City Council Not specified
+------------------------------------------------------
+Transcript: Transcript 4.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.7828682220279632
+- Decisions Made: 0.4874567476550303
+- Action Items: 0.4225771273642583
+- Average: 0.5643006990157505
+
+Jaccard Similarities:
+- Topics Discussed: 0.8
+- Decisions Made: 0.9
+- Action Items: 0.7073170731707317
+- Average: 0.8024390243902438
+********************************************************
+Proposed ordinance 2020-157 to ban the sale and discharge of fireworks in unincorporated King County Amendment One to allow sale and use of ground and hand-held sparkling devices Amendment Two to delay penalties and study non-police enforcement Appointment of Janice Case as Deputy Director of King County Department of Elections Appointment of Taylor Atkinson to the Solid Waste Advisory Committee Amendment One failed Amendment Two was adopted Ordinance 2020-157 as amended received a do pass recommendation Ordinance 2020-131 appointing Janice Case as Deputy Director of the Department of Elections received a do pass recommendation Submit any additional amendment concepts for ordinance 2020-157 All council members March 19, 2021
+********************************************************
+Proposed ordinance to ban the sale and discharge of fireworks in unincorporated King County Impact of fireworks on public safety and property Enforcement and penalties for fireworks violations Equity and social justice concerns related to enforcement Appointment of Janice Case as Deputy Director of the King County Department of Elections Election administration trends and voter trust Amendment One to allow ground and hand-held sparkling devices failed Amendment Two to reduce fines and study non-police enforcement passed Ordinance 2020-157 to ban fireworks in unincorporated King County passed with a do-pass recommendation Janice Case confirmed as Deputy Director of the Department of Elections Submit additional amendment concepts for Ordinance 2020-157 Council members March 19, 2021 Conduct study on non-police response to fireworks violations Executive June 30, 2022 Meet with political parties to build trust in election processes Department of Elections Ongoing
+------------------------------------------------------
+Transcript: Transcript 5.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.7613188819880645
+- Decisions Made: 0.29740895825796587
+- Action Items: 0.7359800721939873
+- Average: 0.5982359708133392
+
+Jaccard Similarities:
+- Topics Discussed: 0.9545454545454546
+- Decisions Made: 0.8181818181818182
+- Action Items: 0.8055555555555556
+- Average: 0.8594276094276095
+********************************************************
+Ordinance on electronic cigarettes and similar devices Public health concerns related to e-cigarettes Regulation of e-cigarettes as tobacco products Impact on businesses and vaping lounges Enforcement challenges Comparison with traditional cigarettes Potential benefits of e-cigarettes for smoking cessation Approved the ordinance on electronic cigarettes and similar devices as written Prepare a letter of support for Assembly Bill 1839 City Manager Not specified
+********************************************************
+Regulation of electronic cigarettes and similar devices Public health concerns related to vaping Impact on local businesses and vaping culture Comparison between traditional cigarettes and e-cigarettes Enforcement challenges of proposed regulations Approval of the ordinance to regulate electronic cigarettes as tobacco products on second reading Rejection of an amendment to allow sampling of non-nicotine vaping products in stores Prepare a letter of support for Assembly Bill 1839 (California Film and Television Job Retention and Promotion Act) City Manager Not specified
+------------------------------------------------------
+Transcript: Transcript 6.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.7280526580665823
+- Decisions Made: 0.0
+- Action Items: 0.4467025737207821
+- Average: 0.3915850772624548
+
+Jaccard Similarities:
+- Topics Discussed: 0.9583333333333334
+- Decisions Made: 0.0
+- Action Items: 0.5294117647058824
+- Average: 0.4959150326797386
+********************************************************
+Budget hearing and public comment Long Beach Justice Fund Water rate increase Investing Youth Campaign Language access policy Code inspectors and technology Marijuana expungement Long Beach Harbor Department budget Public comment period closed Voting on budget items to begin Vote on the FY19 budget for the Long Beach Harbor Department City Council Immediately
+********************************************************
+Long Beach Justice Fund Water and sewer rate increases Long Beach Children and Youth Fund Public comment on budget items Immigrant legal defense fund Language access policy Housing and code enforcement Marijuana expungement  Allocate $250,000 from the General Fund to establish a universal legal defense fund for immigrant residents facing deportation City Council Not specified Approve $200,000 for the Long Beach Children and Youth Fund City Council Not specified House the Children and Youth Fund within the Health Department under the Office of Equity City Council Not specified Fund additional code inspectors and improve code enforcement technology City Council Not specified Support marijuana expungement efforts City Council Not specified Fully fund the language access policy with $210,460 and make the overseeing staff position full-time and structural City Council Not specified
+------------------------------------------------------
+Transcript: Transcript 7.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.765371643500312
+- Decisions Made: 0.7462025072446364
+- Action Items: 0.38710483056938183
+- Average: 0.6328929937714435
+
+Jaccard Similarities:
+- Topics Discussed: 1.0
+- Decisions Made: 0.9230769230769231
+- Action Items: 0.5882352941176471
+- Average: 0.8371040723981901
+********************************************************
+Proposed rezoning for 1245 Queen Street to allow an accessory dwelling unit (ADU) Blueprint Denver and comprehensive plan 2040 Housing and inclusive Denver plan East Colfax Neighborhood Association support Legal protest and public hearing process Impact on affordable housing and neighborhood character Traffic and parking concerns Alley activation and safety Citywide process for ADUs Legal protest requirements and one person, one vote principle Council Bill 447 passed with 12 affirmative votes Review and potentially revise the legal protest requirements for rezoning processes Denver City Council Not specified Expedite permitting processes for affordable housing projects, including ADUs City of Denver Not specified Consider a citywide process for legalizing ADUs Denver City Council Not specified
+********************************************************
+Proposed rezoning of 1245 Queen Street from Eastside X to Eastside 1X to allow an accessory dwelling unit (ADU) Consistency with comprehensive plan 2040, Blueprint Denver, and Housing and Inclusive Denver Impact on affordable housing and neighborhood character Public hearing and community feedback Legal protest and its implications Council Bill 447 (rezoning proposal) was approved with 12 affirmative votes Implement the rezoning of 1245 Queen Street to Eastside 1X City of Denver Planning and Development Effective upon approval (August 5, 2019) Address concerns raised about the legal protest process City Council and Legal Team Ongoing review Consider citywide ADU policy to streamline future rezoning requests City Council and Planning Department Future discussion
+------------------------------------------------------
+Transcript: Transcript 8.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.6978110765153149
+- Decisions Made: 0.0
+- Action Items: 0.4578573547480794
+- Average: 0.38522281042113143
+
+Jaccard Similarities:
+- Topics Discussed: 0.9354838709677419
+- Decisions Made: 0.5142857142857142
+- Action Items: 0.62
+- Average: 0.6899231950844854
+********************************************************
+Allocation of lodging tax Interlocal agreement for lodging tax transmission Proposed motion 2018-0266 and Ordinance 2018-0374 Agreement between the county and the Public Facilities District (PFD) Capital improvements and maintenance of Safeco Field Economic benefits and attendance data Lease agreement between the PFD and the Seattle Mariners Naming rights and potential revenue Public funding and county involvement Neighborhood improvement fund No formal decisions were made during this meeting. Review the potential for issuance of debt in the 1996 financing agreement Andrew Kim Not specified Review the details of the Mariners' obligation to advance funds prior to their availability Andrew Kim Not specified Review the taxing authority of the Public Facilities District Jerry Johnson Not specified
+********************************************************
+Allocation of lodging tax Interlocal agreement for lodging tax funds transmission Proposed Ordinance 2018-0374 Capital improvements for Safeco Field Lease agreement between the Public Facilities District (PFD) and the Seattle Mariners Economic benefits of Safeco Field Neighborhood improvement fund Naming rights for Safeco Field Non-relocation agreement for the Mariners Profit sharing and revenue sharing models Applicable standards for stadium maintenance Proposed Ordinance 2018-0374 would authorize a new agreement and amendment to the existing finance agreement with the PFD The agreement requires lodging tax contributions to be used solely for major capital improvements to the ballpark's basic infrastructure The PFD must inform the county of any proposed improvements annually Lodging tax contributions must be kept in a separate fund and not commingled with other PFD funds The lease agreement includes a 25-year term with two 3-year extension options The Mariners will pay $1.5 million in rent annually, increasing by CPI The Mariners will contribute $3.25 million annually to the capital expenditure fund A neighborhood improvement fund will be established with an initial $2 million deposit The Mariners are required to maintain the stadium to the top third of Major League Baseball stadiums Review and finalize Proposed Ordinance 2018-0374 County Council Not specified Execute the new agreement between the county and the PFD County Executive Not specified Submit annual management and capital maintenance plans Seattle Mariners Annually Deposit $2 million into the neighborhood improvement fund Seattle Mariners Immediate Explore naming rights for Safeco Field Seattle Mariners Not specified Ensure compliance with the non-relocation agreement Seattle Mariners Ongoing
+------------------------------------------------------
+Transcript: Transcript 9.txt
+Model 1: mistralai/mistral-small-3.1-24b-instruct:free
+Model 2: deepseek/deepseek-chat-v3-0324:free
+
+Cosine Similarities:
+- Topics Discussed: 0.5451178453752313
+- Decisions Made: 0.8320502943378437
+- Action Items: 0.3256694736394648
+- Average: 0.56761253778418
+
+Jaccard Similarities:
+- Topics Discussed: 1.0
+- Decisions Made: 1.0
+- Action Items: 0.7631578947368421
+- Average: 0.9210526315789473
+********************************************************
+Review of the Southeast Resource Recovery Facility (SURF) Impact of HB 1857 on diversion credits Operational, environmental, and financial impacts of SURF Alternative methods of waste management Community and council discussion on SURF Public comment on SURF and waste management Approved a study session to review the operation of the Southeast Resource Recovery Facility. Work with the Energy Resources Department to schedule a study session to review the operation of the Southeast Resource Recovery Facility. City Manager N/A Prepare a staff report on SURF for the study session. Staff N/A
+********************************************************
+Southeast Resource Recovery Facility (SERRF) operations and impacts Bill HB 1857 and its effects on city diversion credits Study session to review SERRF's operational, environmental, and financial impacts Comparison of SERRF with alternative waste management methods Potential for SERRF to handle green waste Legislative and technological changes affecting waste management Public interest and involvement in SERRF discussions Approval of a study session to review the Southeast Resource Recovery Facility (SERRF) Schedule a study session to review SERRF's operations, environmental and financial impacts, and compare with alternative waste management methods City Manager and Energy Resources Department Not specified
+------------------------------------------------------
